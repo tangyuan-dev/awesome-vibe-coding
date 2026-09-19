@@ -44,6 +44,8 @@
 | [Continue](https://github.com/continuedev/continue) | 开源 Copilot | ![Stars](https://img.shields.io/github/stars/continuedev/continue) |
 | [Codeium](https://codeium.com) | AI 代码加速 | - |
 | [Tabnine](https://tabnine.com) | AI 代码补全 | - |
+| [NextReset](https://nextreset.ai/) | 独立记录 Codex 重置历史与官方事故来源，含浏览器本地个人计时器 | - |
+
 
 ---
 
