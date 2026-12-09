@@ -43,6 +43,7 @@
 |------|------|-----|
 | [Continue](https://github.com/continuedev/continue) | 开源 Copilot | ![Stars](https://img.shields.io/github/stars/continuedev/continue) |
 | [Codeium](https://codeium.com) | AI 代码加速 | - |
+| [ProPR](https://github.com/integry/propr) | 在独立的 Docker 容器和 Git 工作树中并行运行编码代理，把带标签的 GitHub Issue 转成可审查的拉取请求。 | ![Stars](https://img.shields.io/github/stars/integry/propr) |
 | [Tabnine](https://tabnine.com) | AI 代码补全 | - |
 
 ---
