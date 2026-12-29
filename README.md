@@ -44,6 +44,7 @@
 | [Continue](https://github.com/continuedev/continue) | 开源 Copilot | ![Stars](https://img.shields.io/github/stars/continuedev/continue) |
 | [Codeium](https://codeium.com) | AI 代码加速 | - |
 | [Tabnine](https://tabnine.com) | AI 代码补全 | - |
+| [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) | 试玩交互作品，从案例起草 AI 编程提示词 | ![Stars](https://img.shields.io/github/stars/beacon-ai-labs/dsh-explore) |
 
 ---
 
